@@ -5,3 +5,18 @@
 
 # new a bot
 ![](https://raw.githubusercontent.com/b2etw/workshop-2021-kotlin/main/images/bot-father-2.png)
+
+# getUpdates
+```
+GET https://api.telegram.org/bot${token}/getUpdates
+```
+
+# 
+```
+POST https://api.telegram.org/bot${token}/sendMessage
+Header Content-Type: application/json
+{
+    "chat_id": ${user_id},
+    "text": "Hello Vincent"
+}
+```
