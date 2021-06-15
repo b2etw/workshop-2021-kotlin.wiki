@@ -11,7 +11,7 @@
 GET https://api.telegram.org/bot${token}/getUpdates
 ```
 
-# 
+# sendMessage
 ```
 POST https://api.telegram.org/bot${token}/sendMessage
 Header Content-Type: application/json
